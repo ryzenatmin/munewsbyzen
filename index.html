@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MUNEWS Ultimate by Zen</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;scroll-behavior:smooth}
+body{background:#08080c;color:white}
+header{background:linear-gradient(135deg,#c40000,#111);padding:26px;text-align:center}
+header img{width:92px;margin-bottom:10px}
+header h1{font-size:44px;letter-spacing:2px}
+header p{color:#eee;margin-top:8px}
+nav{background:#151515;display:flex;justify-content:center;gap:16px;padding:14px;position:sticky;top:0;z-index:99;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-weight:bold}
+nav a:hover{color:#ff3333}
+.hero{padding:90px 20px;text-align:center;background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.95)),url('https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1600&q=80');background-size:cover;background-position:center}
+.hero h2{font-size:43px;color:#ff3333}
+.hero p{max-width:780px;margin:15px auto;color:#eee;line-height:1.7}
+.disclaimer{background:#111;padding:15px;text-align:center;color:#bbb;border-bottom:1px solid #222}
+section{padding:44px 7%;border-bottom:1px solid #222}
+h2{color:#ff3333;margin-bottom:18px;font-size:30px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:#16161d;padding:22px;border-radius:16px;box-shadow:0 0 15px #000;line-height:1.6}
+.card h3{color:#ff4444;margin-bottom:10px}
+.badge{display:inline-block;background:#d00000;padding:8px 13px;border-radius:20px;margin:5px}
+button{background:#d00000;color:white;border:0;padding:12px 20px;border-radius:10px;font-weight:bold;cursor:pointer}
+button:hover{background:#ff2222}
+footer{text-align:center;padding:25px;background:#080808;color:#aaa;line-height:1.7}
+.lineup-box{text-align:center;background:#121218;padding:25px;border-radius:18px}
+.pitch{display:grid;gap:14px;margin-top:20px}
+.row{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.player{background:#d00000;padding:10px 14px;border-radius:20px;font-weight:bold}
+.small{color:#bbb;font-size:14px;margin-top:10px}
+.searchBox{width:100%;padding:14px;border-radius:12px;border:1px solid #333;background:#111;color:white;margin:10px 0 20px;font-size:16px}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}
+.filters button{padding:9px 13px;background:#222}
+.filters button.active{background:#d00000}
+.person-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px}
+.person{background:#15151c;border-radius:15px;padding:14px;text-align:center;border:1px solid #24242c}
+.avatar{width:80px;height:80px;border-radius:50%;margin:0 auto 10px;background:linear-gradient(135deg,#d00000,#3a0000);display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:bold}
+.role{font-size:13px;color:#bbb;margin-top:4px}
+</style>
+</head>
+<body>
+
+<header>
+<img src="https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg">
+<h1>MUNEWS</h1>
+<p>By Zen — Media Independen Seputar Manchester United</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#lineup">Line Up</a>
+<a href="#profil">Profil</a>
+<a href="#trofi">Trofi</a>
+<a href="#skuad">Skuad</a>
+<a href="#legends">Legenda</a>
+<a href="#allplayers">Pemain MU</a>
+<a href="#manajer">Manajer</a>
+<a href="#kontak">Kontak</a>
+</nav>
+
+<div class="hero" id="home">
+<h2>Glory Glory Manchester United</h2>
+<p>MUNEWS Ultimate by Zen adalah portal independen berisi line-up, skuad, legenda, mantan pemain, manajer, trofi, galeri, dan database pemain Manchester United.</p>
+<button onclick="document.querySelector('#allplayers').scrollIntoView()">Lihat Database Pemain</button>
+</div>
+
+<div class="disclaimer">
+MUNEWS by Zen adalah media independen dan bukan website resmi Manchester United Football Club.
+</div>
+
+<section id="lineup">
+<h2>Line Up Manchester United 2025/26</h2>
+<div class="lineup-box">
+<h3>Formasi Fanmade: 3-4-2-1</h3>
+<p class="small">Line-up prediksi/fanmade, bisa kamu ubah kapan saja.</p>
+<div class="pitch">
+<div class="row"><div class="player">Benjamin Šeško</div></div>
+<div class="row"><div class="player">Bruno Fernandes</div><div class="player">Bryan Mbeumo</div></div>
+<div class="row"><div class="player">Patrick Dorgu</div><div class="player">Casemiro</div><div class="player">Kobbie Mainoo</div><div class="player">Diogo Dalot</div></div>
+<div class="row"><div class="player">Lisandro Martínez</div><div class="player">Matthijs de Ligt</div><div class="player">Leny Yoro</div></div>
+<div class="row"><div class="player">Senne Lammens</div></div>
+</div>
+</div>
+</section>
+
+<section id="profil">
+<h2>Profil Klub</h2>
+<div class="cards">
+<div class="card"><h3>Nama Klub</h3><p>Manchester United Football Club</p></div>
+<div class="card"><h3>Julukan</h3><p>The Red Devils</p></div>
+<div class="card"><h3>Berdiri</h3><p>1878</p></div>
+<div class="card"><h3>Stadion</h3><p>Old Trafford, Manchester</p></div>
+<div class="card"><h3>Rival Besar</h3><p>Liverpool, Manchester City, Leeds United, Arsenal</p></div>
+</div>
+</section>
+
+<section id="trofi">
+<h2>Prestasi Besar</h2>
+<div class="cards">
+<div class="card"><h3>20x</h3><p>Juara Liga Inggris</p></div>
+<div class="card"><h3>3x</h3><p>Liga Champions / European Cup</p></div>
+<div class="card"><h3>13x</h3><p>FA Cup</p></div>
+<div class="card"><h3>6x</h3><p>League Cup</p></div>
+<div class="card"><h3>1x</h3><p>Europa League</p></div>
+<div class="card"><h3>1x</h3><p>FIFA Club World Cup</p></div>
+</div>
+</section>
+
+<section id="skuad">
+<h2>Skuad 2025/26</h2>
+<div id="squadGrid" class="person-grid"></div>
+</section>
+
+<section id="legends">
+<h2>Hall of Fame & Legenda MU</h2>
+<div id="legendGrid" class="person-grid"></div>
+</section>
+
+<section id="allplayers">
+<h2>Database Pemain yang Pernah Bela MU</h2>
+<p class="small">Cari nama pemain. Data ini bisa kamu tambah terus.</p>
+<input class="searchBox" id="searchInput" placeholder="Cari pemain, contoh: Ronaldo, Rooney, Beckham...">
+<div class="filters">
+<button class="active" onclick="setFilter('Semua', this)">Semua</button>
+<button onclick="setFilter('Legenda', this)">Legenda</button>
+<button onclick="setFilter('Modern', this)">Modern</button>
+<button onclick="setFilter('Sebentar', this)">Sebentar</button>
+<button onclick="setFilter('Kiper', this)">Kiper</button>
+<button onclick="setFilter('Class of 92', this)">Class of 92</button>
+</div>
+<div id="playerGrid" class="person-grid"></div>
+</section>
+
+<section id="manajer">
+<h2>Manajer Manchester United</h2>
+<div id="managerGrid" class="person-grid"></div>
+</section>
+
+<section id="kontak">
+<h2>Kontak MUNEWS</h2>
+<p>Admin: Zen</p>
+<p>WhatsApp: 083120237549</p><br>
+<button onclick="window.location.href='https://wa.me/6283120237549'">Chat Admin</button>
+</section>
+
+<footer>
+<p>© 2026 MUNEWS by Zen. Media berita independen Manchester United.</p>
+<p>Manchester United adalah merek dagang pemilik resminya. Website ini bukan situs resmi klub.</p>
+</footer>
+
+<script>
+const squad=[
+"Senne Lammens","Altay Bayındır","Tom Heaton","Diogo Dalot","Leny Yoro","Matthijs de Ligt","Lisandro Martínez","Harry Maguire","Luke Shaw","Noussair Mazraoui","Patrick Dorgu","Casemiro","Kobbie Mainoo","Bruno Fernandes","Mason Mount","Manuel Ugarte","Matheus Cunha","Bryan Mbeumo","Amad Diallo","Joshua Zirkzee","Benjamin Šeško","Chido Obi"
+];
+
+const legends=[
+"Sir Bobby Charlton","George Best","Denis Law","Duncan Edwards","Eric Cantona","Bryan Robson","Roy Keane","Ryan Giggs","Paul Scholes","David Beckham","Gary Neville","Wayne Rooney","Cristiano Ronaldo","Peter Schmeichel","Edwin van der Sar","Rio Ferdinand","Nemanja Vidić","Patrice Evra","Ole Gunnar Solskjær","Ruud van Nistelrooy","Michael Carrick","Mark Hughes","Steve Bruce","Denis Irwin","Andy Cole","Dwight Yorke","Teddy Sheringham","Jaap Stam","Nicky Butt","Park Ji-sung"
+];
+
+const players=[
+["Sir Bobby Charlton","Legenda"],["George Best","Legenda"],["Denis Law","Legenda"],["Duncan Edwards","Legenda"],["Nobby Stiles","Legenda"],["Bill Foulkes","Legenda"],["Roger Byrne","Legenda"],["Harry Gregg","Legenda"],
+["Bryan Robson","Legenda"],["Mark Hughes","Legenda"],["Steve Bruce","Legenda"],["Gary Pallister","Legenda"],["Paul Ince","Legenda"],["Eric Cantona","Legenda"],
+["Ryan Giggs","Class of 92"],["Paul Scholes","Class of 92"],["David Beckham","Class of 92"],["Gary Neville","Class of 92"],["Phil Neville","Class of 92"],["Nicky Butt","Class of 92"],
+["Roy Keane","Legenda"],["Peter Schmeichel","Kiper"],["Ole Gunnar Solskjær","Legenda"],["Dwight Yorke","Legenda"],["Andy Cole","Legenda"],["Teddy Sheringham","Legenda"],["Jaap Stam","Legenda"],
+["Ruud van Nistelrooy","Legenda"],["Rio Ferdinand","Legenda"],["Nemanja Vidić","Legenda"],["Patrice Evra","Legenda"],["Michael Carrick","Legenda"],["Edwin van der Sar","Kiper"],
+["Cristiano Ronaldo","Legenda"],["Wayne Rooney","Legenda"],["Carlos Tevez","Modern"],["Nani","Modern"],["Park Ji-sung","Modern"],["Dimitar Berbatov","Modern"],["Antonio Valencia","Modern"],["Javier Hernández","Modern"],
+["Robin van Persie","Modern"],["Juan Mata","Modern"],["Ander Herrera","Modern"],["Zlatan Ibrahimović","Modern"],["Romelu Lukaku","Modern"],["David de Gea","Kiper"],["Paul Pogba","Modern"],["Anthony Martial","Modern"],["Marcus Rashford","Modern"],["Jadon Sancho","Modern"],["Rasmus Højlund","Modern"],
+["Radamel Falcao","Sebentar"],["Ángel Di María","Sebentar"],["Alexis Sánchez","Sebentar"],["Bastian Schweinsteiger","Sebentar"],["Henrik Larsson","Sebentar"],["Michael Owen","Sebentar"],["Odion Ighalo","Sebentar"],["Wout Weghorst","Sebentar"],["Marcel Sabitzer","Sebentar"],["Sergio Reguilón","Sebentar"],["Sofyan Amrabat","Sebentar"],
+["Fabien Barthez","Kiper"],["Tim Howard","Kiper"],["Ben Foster","Kiper"],["Dean Henderson","Kiper"],
+["Daley Blind","Modern"],["Marouane Fellaini","Modern"],["Henrikh Mkhitaryan","Modern"],["Memphis Depay","Modern"],["Morgan Schneiderlin","Modern"],["Matteo Darmian","Modern"],["Chris Smalling","Modern"],["Phil Jones","Modern"],["Jesse Lingard","Modern"],["Scott McTominay","Modern"],["Fred","Modern"],["Raphaël Varane","Modern"],["Christian Eriksen","Modern"],["Donny van de Beek","Modern"],["Aaron Wan-Bissaka","Modern"],["Alex Telles","Modern"]
+];
+
+const managers=[
+"Ernest Mangnall","Scott Duncan","Sir Matt Busby","Wilf McGuinness","Frank O'Farrell","Tommy Docherty","Dave Sexton","Ron Atkinson","Sir Alex Ferguson","David Moyes","Ryan Giggs","Louis van Gaal","José Mourinho","Ole Gunnar Solskjær","Ralf Rangnick","Erik ten Hag","Ruben Amorim"
+];
+
+let currentFilter="Semua";
+
+function initials(name){
+return name.split(" ").filter(Boolean).slice(0,2).map(w=>w[0]).join("").toUpperCase();
+}
+
+function card(name,role){
+return `<div class="person"><div class="avatar">${initials(name)}</div><h3>${name}</h3><div class="role">${role}</div></div>`;
+}
+
+function renderSimple(list,el,role){
+document.getElementById(el).innerHTML=list.map(n=>card(n,role)).join("");
+}
+
+function renderPlayers(){
+const q=document.getElementById("searchInput").value.toLowerCase();
+const filtered=players.filter(([name,cat])=>(currentFilter==="Semua"||cat===currentFilter)&&name.toLowerCase().includes(q));
+document.getElementById("playerGrid").innerHTML=filtered.map(([n,c])=>card(n,c)).join("");
+}
+
+function setFilter(f,btn){
+currentFilter=f;
+document.querySelectorAll(".filters button").forEach(b=>b.classList.remove("active"));
+btn.classList.add("active");
+renderPlayers();
+}
+
+document.getElementById("searchInput").addEventListener("input",renderPlayers);
+renderSimple(squad,"squadGrid","Skuad 2025/26");
+renderSimple(legends,"legendGrid","Legenda MU");
+renderSimple(managers,"managerGrid","Manajer MU");
+renderPlayers();
+</script>
+
+</body>
+</html>
